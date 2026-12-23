@@ -1,0 +1,26 @@
+{
+  "name": "Path Finder",
+  "private": true,
+  "version": "1.1.0",
+  "description": "Path Finder – an interactive graph algorithm visualizer (BFS, DFS, Dijkstra's, A*) built with React.",
+  "author": "Shayan Javed",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  }
+}
